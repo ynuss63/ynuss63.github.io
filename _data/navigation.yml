@@ -67,6 +67,8 @@ courses:
     url: /mechanics-methods/
   - title: "高等数学"
     url: /advanced-math/
+  - title: "文科数学"
+    url: /liberal-arts-math/
   - title: "统计拔尖班选拔"
     url: /stat-selection/
   - title: "常微分方程"
