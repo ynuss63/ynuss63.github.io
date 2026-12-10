@@ -65,8 +65,6 @@ courses:
     url: /mechanics/
   - title: "理论力学的数学方法"
     url: /mechanics-methods/
-  - title: "高等数学"
-    url: /advanced-math/
   - title: "文科数学"
     url: /liberal-arts-math/
   - title: "统计拔尖班选拔"
