@@ -31,6 +31,8 @@ courses:
     url: /fourier-analysis/
   - title: "实变函数"
     url: /real-analysis/
+  - title: "实分析"
+    url: /real-analysis-advanced/
   - title: "复变函数论"
     url: /complex-analysis/
   - title: "近世代数"
@@ -49,6 +51,14 @@ courses:
     url: /math-statistics/
   - title: "数值分析"
     url: /numerical-analysis/
+  - title: "优化理论与算法"
+    url: /optimization-theory/
+  - title: "数据结构与算法设计"
+    url: /data-structures/
+  - title: "数据科学导论"
+    url: /intro-data-science/
+  - title: "数据科学概率基础"
+    url: /probability-data-science/
   - title: "数学建模"
     url: /math-modeling/
   - title: "现代几何基础"

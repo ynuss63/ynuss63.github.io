@@ -33,8 +33,13 @@ excerpt: "云南大学理学课程历年试卷合集，由同学们自愿投稿�
 <a href="/probability/">概率论</a>
 <a href="/math-statistics/">数理统计</a>
 <a href="/numerical-analysis/">数值分析</a>
+<a href="/optimization-theory/">优化理论与算法</a>
+<a href="/data-structures/">数据结构与算法设计</a>
+<a href="/intro-data-science/">数据科学导论</a>
+<a href="/probability-data-science/">数据科学概率基础</a>
 <a href="/ode/">常微分方程</a>
 <a href="/real-analysis/">实变函数</a>
+<a href="/real-analysis-advanced/">实分析</a>
 <a href="/complex-analysis/">复变函数论</a>
 <a href="/modern-algebra/">近世代数</a>
 <a href="/abstract-algebra/">抽象代数</a>
